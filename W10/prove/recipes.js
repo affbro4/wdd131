@@ -333,3 +333,5 @@ document.querySelector("#search form").addEventListener("submit", function (even
 // Display all recipes when the page first loads
 displayRecipes([recipes[0]]);
 
+
+
